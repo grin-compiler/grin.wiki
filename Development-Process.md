@@ -1,5 +1,3 @@
-Development process:
-
 1. Create a ticket with the 'proposal' label
 1. Discussion about the proposal. It could have two outcomes; Accepted or Rejected. When accepted:
 1. Create a feature branch, including the ticket in the feature branch
