@@ -1,0 +1,1 @@
+Please visit the [Homepage](https://grin-compiler.github.io/) for more information, or browse through the other wiki pages.
