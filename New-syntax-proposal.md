@@ -50,7 +50,7 @@ data FName
   = F { fName :: Name }
   | E { fname :: Name }
 
-Exp = ... | SAApp FName [Name] | ...
+Exp = ... | SApp FName [Name] | ...
 ```
 
 Structural
